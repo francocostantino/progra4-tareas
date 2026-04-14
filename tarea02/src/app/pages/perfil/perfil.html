@@ -1,0 +1,7 @@
+
+<button (click)="traerUsuario()">mostrar usuario</button>
+<p>{{this.githubService.usuarioGitHub().name}}</p>
+<img [src]="this.githubService.usuarioGitHub().avatar_url" alt="">
+<p><a href={{this.githubService.usuarioGitHub().html_url}} target="_blank" rel="noopener noreferrer">{{this.githubService.usuarioGitHub().html_url}}</a></p>
+<p>cantidad de repositorios publicos: {{this.githubService.usuarioGitHub().public_repos}}</p>
+<p>ultimo update: {{this.githubService.usuarioGitHub().updated_at}}</p>
